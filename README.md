@@ -2,7 +2,7 @@
 
 一张照片，一瓶晚霞。把今天的颜色寄给远方的人，让它落进另一片风景。
 
-[装一瓶自己的晚霞](https://kkm6744.github.io/dusk-in-a-bottle/) · [收下上海的晚霞](https://kkm6744.github.io/dusk-in-a-bottle/?c=42303d6e546f7a7ebbd17f8aee7b6efb9978fdb18c)
+[手机轻量版](https://kkm6744.github.io/dusk-in-a-bottle/m/) · [装一瓶自己的晚霞](https://kkm6744.github.io/dusk-in-a-bottle/) · [收下上海的晚霞](https://kkm6744.github.io/dusk-in-a-bottle/?c=42303d6e546f7a7ebbd17f8aee7b6efb9978fdb18c)
 
 1. 选择照片，点「装入瓶中」，也可以拖动照片或开启手机倾斜。
 2. 点「送给朋友」，复制链接发到微信，或者让朋友扫二维码。
@@ -13,3 +13,5 @@
 ## 运行
 
 直接打开 `index.html` 即可体验。页面自带样片、字体和二维码生成器，相关许可随文件附带。`sunset.jpg` 用作链接预览图，`.nojekyll` 让 GitHub Pages 直接发布静态文件。
+
+手机轻量版的入口是 `m/index.html`，缩小了两张内置样片并精简了字体。自己选的照片使用与完整版相同的处理方式。
